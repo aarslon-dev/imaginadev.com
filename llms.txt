@@ -15,6 +15,10 @@
 - [Isleplace](https://imaginadev.com/isleplace/): a daily Bridges (Hashiwokakero) puzzle. Join the islands with bridges until every island has its number.
 - [Nineplace](https://imaginadev.com/nineplace/): a calm daily Sudoku whose hints name the technique and show the squares that prove it.
 
+## In development
+
+- [Vistello](https://vistello.app/): a touchscreen desk companion from ImaginaDev, in development.
+
 ## Contact
 
 - Support: support@imaginadev.com
