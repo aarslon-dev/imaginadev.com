@@ -5,14 +5,14 @@
 ## Apps on the App Store
 
 - [Moonplace](https://imaginadev.com/moonplace/): a free daily Star Battle style logic puzzle for iPhone. Place one moon in every row, column and colored region, with no two moons touching. Hints explain the logic. App Store: https://apps.apple.com/app/id6819076774
-- [Heightlings](https://imaginadev.com/heightlings/): measure your kids' height with the iPhone camera and follow their growth on CDC and WHO growth charts, each child as a cartoon character. App Store: https://apps.apple.com/app/id6818657768
+- [Heightlings](https://imaginadev.com/heightlings/): a kids' height tracker for iPhone. Measure your child's height with the iPhone camera (iPhone Pro models with LiDAR) or enter it by hand, see their percentile on the CDC growth charts (ages 2 to 20) and WHO child growth standards (birth to 2), follow their growth on a chart, and see each child as a cartoon character. Free for one child; Heightlings Plus ($2.99 one-time) adds unlimited children, growth projections and a family target height from the parents' heights. No ads, no subscription, no account; data stays in your private iCloud. App Store: https://apps.apple.com/app/id6818657768
 - [Evenplace](https://imaginadev.com/evenplace/): a free daily Takuzu (binary puzzle) game for iPhone. Fill the board with two kinds of pieces, evenly, never three alike in a line. App Store: https://apps.apple.com/app/id6822012554
 - [Sleeplings](https://imaginadev.com/sleeplings/): sleep sounds, cozy scenes and music for babies and little ones, with a sleep timer and a dark sleep screen. App Store: https://apps.apple.com/app/id6831368757
+- [Quiltplace](https://imaginadev.com/quiltplace/): a free daily Shikaku puzzle for iPhone. Cut the grid into rectangles, one number in each, and watch a quilt come together. App Store: https://apps.apple.com/app/id6822010333
+- [Isleplace](https://imaginadev.com/isleplace/): a free daily Bridges (Hashiwokakero) puzzle for iPhone and iPad. Join the islands with bridges until every island has its number. App Store: https://apps.apple.com/app/id6823414764
 
 ## Coming soon
 
-- [Quiltplace](https://imaginadev.com/quiltplace/): a daily Shikaku puzzle. Cut the grid into rectangles, one number in each.
-- [Isleplace](https://imaginadev.com/isleplace/): a daily Bridges (Hashiwokakero) puzzle. Join the islands with bridges until every island has its number.
 - [Nineplace](https://imaginadev.com/nineplace/): a calm daily Sudoku whose hints name the technique and show the squares that prove it.
 
 ## In development

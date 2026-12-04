@@ -3,10 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heightlings Support</title>
-<meta name="description" content="Help and support for Heightlings, an iPhone app by ImaginaDev LLC that measures kids' height and tracks growth.">
+<title>Heightlings: a kids' height tracker and growth chart app for iPhone</title>
+<meta name="description" content="Heightlings is a free iPhone app for tracking your child's height. Measure with the camera or enter heights by hand, see percentiles on the CDC and WHO growth charts, and watch each child grow as their own cartoon character. No ads, no subscription, no account.">
 <link rel="canonical" href="https://imaginadev.com/heightlings/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Heightlings: track your kids' height and growth on iPhone">
+<meta property="og:description" content="Measure your child's height, see their percentile on CDC and WHO growth charts, and watch them grow as their own cartoon character.">
+<meta property="og:url" content="https://imaginadev.com/heightlings/">
+<meta property="og:image" content="https://imaginadev.com/studio/icons/heightlings.png">
 <meta name="apple-itunes-app" content="app-id=6818657768">
+<link rel="icon" href="/assets/favicon.svg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -14,63 +20,165 @@
   "name": "Heightlings: Kids Growth Chart",
   "alternateName": "Heightlings",
   "url": "https://imaginadev.com/heightlings/",
-  "sameAs": [
-    "https://apps.apple.com/app/id6818657768"
-  ],
-  "description": "Measure your kids' height with the iPhone camera and follow their growth on CDC and WHO growth charts, each child as a cartoon character. Heights sync through your private iCloud.",
+  "sameAs": ["https://apps.apple.com/app/id6818657768"],
+  "description": "A kids' height tracker for iPhone. Measure your child's height with the iPhone camera (on iPhone Pro models with LiDAR) or enter it by hand, see their percentile on the CDC growth charts (ages 2 to 20) and the WHO child growth standards (birth to 2), follow their growth on a chart, and see each child as a cartoon character made with Apple's Image Playground. Heights sync through your private iCloud. No ads, no subscription, no account.",
   "image": "https://imaginadev.com/studio/icons/heightlings.png",
+  "screenshot": [
+    "https://imaginadev.com/assets/heightlings-screen-1.webp",
+    "https://imaginadev.com/assets/heightlings-screen-2.webp",
+    "https://imaginadev.com/assets/heightlings-screen-3.webp"
+  ],
   "operatingSystem": "iOS",
   "applicationCategory": "HealthApplication",
   "inLanguage": "en",
   "isAccessibleForFree": true,
   "offers": [
-    {
-      "@type": "Offer",
-      "name": "Heightlings",
-      "price": "0",
-      "priceCurrency": "USD",
-      "url": "https://apps.apple.com/app/id6818657768"
-    }
+    {"@type": "Offer", "name": "Heightlings (free for one child)", "price": "0", "priceCurrency": "USD", "url": "https://apps.apple.com/app/id6818657768"},
+    {"@type": "Offer", "name": "Heightlings Plus (unlimited children, characters for every child, growth projections and family target height; one-time purchase)", "price": "2.99", "priceCurrency": "USD"}
   ],
-  "publisher": {
-    "@type": "Organization",
-    "name": "ImaginaDev LLC",
-    "url": "https://imaginadev.com",
-    "email": "support@imaginadev.com"
-  }
+  "publisher": {"@type": "Organization", "name": "ImaginaDev LLC", "url": "https://imaginadev.com", "email": "support@imaginadev.com"},
+  "author": {"@type": "Organization", "name": "ImaginaDev LLC", "url": "https://imaginadev.com"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is a good app to track my child's height?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Heightlings is a free iPhone app made for exactly that. You log your child's height (with the iPhone camera on iPhone Pro models, or by hand from a tape measure or a pediatrician visit), and it shows their percentile on the CDC and WHO growth charts and draws their growth over time. Each child appears as their own cartoon character. It has no ads, no subscription and needs no account."}},
+    {"@type": "Question", "name": "How do I know if my child is growing normally?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Growth charts compare a child's height with children of the same age and sex. Children of many different percentiles are healthy; what pediatricians usually look at is whether a child follows their own curve over time. Heightlings shows the percentile for every measurement and the line through all of them, so you can see that pattern. It is for general information, not a diagnosis. Talk to your pediatrician about any concerns."}},
+    {"@type": "Question", "name": "How tall will my child be?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No app can know for sure. With Heightlings Plus, the chart shows where your child's current path points if they keep growing near their current percentile, and a family target range worked out from the parents' heights. Both are estimates to give you an idea, not predictions."}},
+    {"@type": "Question", "name": "Can I measure my child with my iPhone camera?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes, on iPhone Pro models, which have the LiDAR sensor Heightlings uses to measure from the floor to the top of the head. On other iPhones you enter heights by hand, from a tape measure or a doctor's visit."}},
+    {"@type": "Question", "name": "Is Heightlings free?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes, for one child, including the camera measure, percentiles, the growth chart, a character, iCloud sync, backup and CSV export. Heightlings Plus is a one-time purchase ($2.99 in the US) for more children, characters for every child, growth projections and the family target height. It works with Family Sharing. There are no ads and no subscription."}},
+    {"@type": "Question", "name": "Is Heightlings a medical device?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No. Heightlings is for general information and uses the published CDC and WHO growth data. It does not diagnose anything. Talk to your pediatrician about any concerns."}}
+  ]
 }
 </script>
 <style>
-  :root { --ink:#16203A; --muted:#4A5270; --bg:#F4F5F7; --card:#FFFFFF; --line:#DCE3EC; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink:#E8ECF4; --muted:#A9B1C6; --bg:#0F1422; --card:#161D2F; --line:#26304A; }
-  }
+  :root { --ink:#16203A; --muted:#4A5270; --bg:#F3F6FA; --card:#FFFFFF; --line:#DCE3EC; --accent:#C2552B; --navy:#16203A; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink);
-         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:48px 20px 64px; }
-  h1 { font-family:Georgia, "Times New Roman", serif; font-size:2.2rem; line-height:1.2; margin:0 0 6px; }
-  h2 { font-size:1.15rem; margin:36px 0 8px; }
-  h3 { font-size:1rem; margin:22px 0 4px; }
-  p, li { color:var(--ink); }
-  .meta { color:var(--muted); margin:0 0 28px; }
+         font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:40px 20px 64px; }
+  .brand { font-weight:600; color:var(--accent); text-decoration:none; letter-spacing:0.02em; }
+  .hero { display:flex; gap:20px; align-items:center; margin:28px 0 10px; }
+  .hero img { width:84px; height:84px; border-radius:20px; box-shadow:0 6px 18px rgba(22,32,58,.16); flex:none; }
+  h1 { font-family:Georgia, "Times New Roman", serif; font-size:2.4rem; line-height:1.15; margin:0; }
+  .tagline { color:var(--muted); margin:4px 0 0; font-size:1.05rem; }
+  .lead { font-size:1.12rem; max-width:690px; margin:22px 0 22px; }
+  .store { display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-weight:600;
+           padding:13px 24px; border-radius:999px; }
+  .store:hover { background:#2A3760; }
+  .facts { color:var(--muted); font-size:0.95rem; margin:12px 0 0; }
+  .shots { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin:36px 0 8px; }
+  .shots figure { margin:0; }
+  .shots img { width:100%; height:auto; border-radius:22px; display:block; box-shadow:0 10px 26px rgba(22,32,58,.14); }
+  .shots figcaption { color:var(--muted); font-size:0.88rem; margin-top:8px; text-align:center; }
+  h2 { font-family:Georgia, "Times New Roman", serif; font-size:1.55rem; margin:48px 0 10px; }
+  h3 { font-size:1.02rem; margin:22px 0 4px; }
+  .grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px 20px; }
+  .card h3 { margin:0 0 4px; }
+  .card p { margin:0; }
   .summary { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 22px; }
-  a { color:inherit; }
-  footer { margin-top:48px; color:var(--muted); font-size:0.9rem; }
+  .price { display:grid; grid-template-columns:repeat(2, 1fr); gap:14px; }
+  .price ul { margin:8px 0 0; padding-left:20px; }
+  .price .tag { font-weight:700; color:var(--accent); }
+  .note { color:var(--muted); font-size:0.92rem; }
+  a { color:var(--ink); }
+  footer { margin-top:56px; color:var(--muted); font-size:0.9rem; border-top:1px solid var(--line); padding-top:18px; }
+  @media (max-width:640px) {
+    h1 { font-size:2rem; }
+    .hero img { width:68px; height:68px; border-radius:16px; }
+    .shots { grid-template-columns:repeat(3, 72%); overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px; }
+    .shots figure { scroll-snap-align:start; }
+    .grid, .price { grid-template-columns:1fr; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <h1>Heightlings Support</h1>
-  <p class="meta">Measure your kids' height and watch them grow · ImaginaDev LLC</p>
-  <p style="margin:0 0 28px"><a href="https://apps.apple.com/app/id6818657768" style="display:inline-block;background:#16203A;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px">Download on the App Store</a></p>
+  <a class="brand" href="https://imaginadev.com">ImaginaDev</a>
 
+  <div class="hero">
+    <img src="/studio/icons/heightlings.png" width="84" height="84" alt="Heightlings app icon">
+    <div>
+      <h1>Heightlings</h1>
+      <p class="tagline">A kids' height tracker for iPhone</p>
+    </div>
+  </div>
+
+  <p class="lead">Measure your child's height, see their percentile on the CDC and WHO growth charts, and watch them grow as their own cartoon character. Log a height with the iPhone camera or by hand, and Heightlings tells you in plain words where your child stands, like "taller than 65 of 100 boys his age", and draws their growth over the years.</p>
+
+  <a class="store" href="https://apps.apple.com/app/id6818657768">Download on the App Store</a>
+  <p class="facts">Free for one child · iPhone · No ads · No subscription · No account · Heightlings Plus, one-time $2.99 in the US</p>
+
+  <div class="shots">
+    <figure><img src="/assets/heightlings-screen-1.webp" width="640" height="1391" alt="Heightlings home screen: three children as cartoon characters standing on a height ruler, with each child's height and percentile"><figcaption>Your crew, side by side</figcaption></figure>
+    <figure><img src="/assets/heightlings-screen-2.webp" width="640" height="1391" alt="A child's page in Heightlings: height 4 feet 3.8 inches, 65th percentile, and a height-for-age growth chart"><figcaption>Percentiles in plain words</figcaption></figure>
+    <figure><img src="/assets/heightlings-screen-3.webp" width="640" height="1391" alt="The Heightlings growth chart projected to age 20, with the family target range from the parents' heights"><figcaption>Where their path points</figcaption></figure>
+  </div>
+
+  <h2>What you get</h2>
+  <div class="grid">
+    <div class="card"><h3>Measure with the camera</h3><p>On iPhone Pro models, stand your child against a wall and Heightlings reads their height from the floor to the top of the head with the LiDAR sensor. On any iPhone you can enter a height from a tape measure or the pediatrician's office.</p></div>
+    <div class="card"><h3>Real growth charts</h3><p>Every height is placed on the CDC growth charts for ages 2 to 20 and the WHO child growth standards from birth to 2, for boys and girls. You see the percentile and what it means in everyday words.</p></div>
+    <div class="card"><h3>A chart that tells the story</h3><p>All of a child's heights on one line, with the bands for the middle half and 90% of children their age. Pinch to zoom, tap a point to see that measurement.</p></div>
+    <div class="card"><h3>How tall might they be?</h3><p>With Plus, look ahead 1 year, 5 years or to age 20 along your child's current percentile, plus a family target range worked out from the parents' heights. Estimates to give you an idea, not predictions.</p></div>
+    <div class="card"><h3>Each child as a character</h3><p>Turn a photo into a friendly cartoon of your child with Apple's Image Playground, and see your kids stand side by side on the height ruler. Needs a device with Apple Intelligence.</p></div>
+    <div class="card"><h3>Private by design</h3><p>No account and no ads. Your family's heights sync between your own devices through your private iCloud, and we don't collect any data. Back up to a file or export every height as a CSV anytime.</p></div>
+  </div>
+
+  <h2>What it costs</h2>
+  <div class="price">
+    <div class="card"><span class="tag">Free</span>
+      <ul>
+        <li>One child, with their own character</li>
+        <li>Camera measure and manual entry</li>
+        <li>Percentiles and the growth chart</li>
+        <li>iCloud sync, backup and CSV export</li>
+      </ul>
+    </div>
+    <div class="card"><span class="tag">Heightlings Plus, one-time $2.99</span>
+      <ul>
+        <li>Unlimited children</li>
+        <li>A character for every child</li>
+        <li>Growth projections to 1 year, 5 years and age 20</li>
+        <li>Family target height from the parents' heights</li>
+        <li>Works with Family Sharing</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">US price. No ads and no subscription, ever. Nothing you've entered is ever locked away: every child, height and chart stays yours.</p>
+
+  <h2>Questions parents ask</h2>
+
+  <h3>What is a good app to track my child's height?</h3>
+  <p>Heightlings is a free iPhone app made for exactly that. You log your child's height, with the iPhone camera on iPhone Pro models or by hand from a tape measure or a pediatrician visit, and it shows their percentile on the CDC and WHO growth charts and draws their growth over time. Each child appears as their own cartoon character.</p>
+
+  <h3>How do I know if my child is growing normally?</h3>
+  <p>Growth charts compare a child's height with children of the same age and sex. Children of many different percentiles are healthy; what pediatricians usually look at is whether a child follows their own curve over time. Heightlings shows the percentile for every measurement and the line through all of them, so you can see that pattern. It is for general information, not a diagnosis. Talk to your pediatrician about any concerns.</p>
+
+  <h3>How tall will my child be?</h3>
+  <p>No app can know for sure. With Heightlings Plus, the chart shows where your child's current path points if they keep growing near their current percentile, and a family target range worked out from the parents' heights. Both are estimates to give you an idea.</p>
+
+  <h3>What ages does it cover?</h3>
+  <p>From birth to age 20. Under 2, Heightlings uses the WHO child growth standards, which measure length lying down; from 2, the CDC growth charts for standing height. The curves step slightly where the two meet, which is normal.</p>
+
+  <h3>Is Heightlings a medical device?</h3>
+  <p>No. It is for general information and uses the published CDC and WHO growth data. It does not diagnose anything.</p>
+
+  <h2>Help and support</h2>
   <div class="summary">
     <strong>Need help?</strong>
     <p style="margin:6px 0 0">Email <a href="mailto:support@imaginadev.com">support@imaginadev.com</a>. Tell us your iPhone model and iOS version if something isn't working.</p>
   </div>
-
-  <h2>Common questions</h2>
 
   <h3>Why don't I see the camera Measure option?</h3>
   <p>Camera measuring uses the LiDAR sensor, which is on iPhone Pro models. On other iPhones you can enter heights by hand.</p>
