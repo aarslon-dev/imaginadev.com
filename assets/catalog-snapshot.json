@@ -35,7 +35,7 @@
       "icon": "studio-icon-quiltplace",
       "iconURL": "https://imaginadev.com/studio/icons/quiltplace.png",
       "sharedFile": "quiltplace-progress.json",
-      "live": false
+      "live": true
     },
     {
       "name": "Isleplace",
@@ -44,7 +44,7 @@
       "icon": "studio-icon-isleplace",
       "iconURL": "https://imaginadev.com/studio/icons/isleplace.png",
       "sharedFile": "isleplace-progress.json",
-      "live": false
+      "live": true
     },
     {
       "name": "Nineplace",
@@ -53,7 +53,7 @@
       "icon": "studio-icon-nineplace",
       "iconURL": "https://imaginadev.com/studio/icons/nineplace.png",
       "sharedFile": "nineplace-progress.json",
-      "live": false
+      "live": true
     }
   ]
 }

@@ -10,10 +10,7 @@
 - [Sleeplings](https://imaginadev.com/sleeplings/): sleep sounds, cozy scenes and music for babies and little ones, with a sleep timer and a dark sleep screen. App Store: https://apps.apple.com/app/id6831368757
 - [Quiltplace](https://imaginadev.com/quiltplace/): a free daily Shikaku puzzle for iPhone. Cut the grid into rectangles, one number in each, and watch a quilt come together. App Store: https://apps.apple.com/app/id6822010333
 - [Isleplace](https://imaginadev.com/isleplace/): a free daily Bridges (Hashiwokakero) puzzle for iPhone and iPad. Join the islands with bridges until every island has its number. App Store: https://apps.apple.com/app/id6823414764
-
-## Coming soon
-
-- [Nineplace](https://imaginadev.com/nineplace/): a calm daily Sudoku whose hints name the technique and show the squares that prove it.
+- [Nineplace](https://imaginadev.com/nineplace/): a free daily Sudoku for iPhone and iPad, made for iPhone Duo, whose hints name the technique and show the squares that prove it. App Store: https://apps.apple.com/app/id6824695087
 
 ## In development
 

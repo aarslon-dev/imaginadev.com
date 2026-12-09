@@ -62,7 +62,7 @@
       "icon": "studio-icon-nineplace",
       "iconURL": "https://imaginadev.com/studio/icons/nineplace.png",
       "sharedFile": "nineplace-progress.json",
-      "live": false
+      "live": true
     }
   ]
 }
