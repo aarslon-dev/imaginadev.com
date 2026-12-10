@@ -8,7 +8,20 @@
       "icon": "studio-icon-moonplace",
       "iconURL": "https://imaginadev.com/studio/icons/moonplace.png",
       "sharedFile": null,
-      "live": true
+      "live": true,
+      "lines": {
+        "es": "Un rompecabezas lógico diario: una luna en cada fila, columna y región, y ninguna se toca.",
+        "pt-BR": "Um quebra-cabeça lógico diário: uma lua em cada linha, coluna e região, sem nenhuma se tocar.",
+        "fr": "Un casse-tête logique quotidien : une lune par ligne, colonne et région, et aucune ne se touche.",
+        "de": "Ein tägliches Logikrätsel: ein Mond in jeder Zeile, Spalte und Farbe, und keine zwei berühren sich.",
+        "ja": "毎日のロジックパズル。各行・各列・各ブロックに月を1つずつ、月どうしは接しないように置きます。",
+        "ko": "매일 새로운 논리 퍼즐. 모든 행, 열, 영역에 달을 하나씩, 서로 닿지 않게 놓아요.",
+        "it": "Un rompicapo logico quotidiano: una luna in ogni riga, colonna e regione, e nessuna si tocca.",
+        "zh-Hant": "每日邏輯謎題：每一列、每一行、每個區域各放一個月亮，而且月亮彼此不能相鄰。",
+        "ru": "Ежедневная логическая головоломка: по одной луне в каждой строке, столбце и области, и луны не касаются.",
+        "tr": "Günlük bir mantık bulmacası: her satıra, sütuna ve bölgeye bir ay, ve hiçbiri birbirine değmez.",
+        "uz": "Har kungi mantiqiy boshqotirma: har bir qator, ustun va hududga bittadan oy, ular bir-biriga tegmaydi."
+      }
     },
     {
       "name": "Heightlings",
@@ -17,7 +30,20 @@
       "icon": "studio-icon-heightlings",
       "iconURL": "https://imaginadev.com/studio/icons/heightlings.png",
       "sharedFile": null,
-      "live": true
+      "live": true,
+      "lines": {
+        "es": "Mide a tus hijos con la cámara y sigue su crecimiento en curvas reales, cada uno como un personaje animado.",
+        "pt-BR": "Meça seus filhos com a câmera e acompanhe o crescimento em curvas reais, cada um como um personagem de desenho.",
+        "fr": "Mesurez vos enfants avec l’appareil photo et suivez leur croissance sur de vraies courbes, chacun en personnage de dessin animé.",
+        "de": "Miss deine Kinder mit der Kamera und verfolge ihr Wachstum auf echten Kurven, jedes als Comicfigur.",
+        "ja": "カメラで子どもの身長を測り、本物の成長曲線で成長を記録。一人ひとりがキャラクターになります。",
+        "ko": "카메라로 아이 키를 재고 실제 성장 곡선으로 성장을 지켜보세요. 아이마다 캐릭터가 생겨요.",
+        "it": "Misura i tuoi bambini con la fotocamera e segui la crescita su curve reali, ognuno come un personaggio dei cartoni.",
+        "zh-Hant": "用相機量孩子的身高，在真正的生長曲線上追蹤成長，每個孩子都是一個卡通角色。",
+        "ru": "Измеряйте рост детей камерой и следите за ним по настоящим кривым роста, каждый ребёнок в виде мультяшного героя.",
+        "tr": "Çocuklarınızı kamerayla ölçün, büyümelerini gerçek eğrilerde izleyin; her biri bir çizgi film karakteri olsun.",
+        "uz": "Farzandlaringiz boʻyini kamera bilan oʻlchang va oʻsishini haqiqiy jadvallarda kuzating, har biri multfilm qahramoni boʻlib."
+      }
     },
     {
       "name": "Evenplace",
@@ -26,7 +52,20 @@
       "icon": "studio-icon-evenplace",
       "iconURL": "https://imaginadev.com/studio/icons/evenplace.png",
       "sharedFile": "evenplace-progress.json",
-      "live": true
+      "live": true,
+      "lines": {
+        "es": "Llena el tablero con dos tipos de piezas, en igual número, sin tres iguales en línea.",
+        "pt-BR": "Preencha o tabuleiro com dois tipos de peças, em número igual, sem três iguais em linha.",
+        "fr": "Remplissez la grille avec deux sortes de pièces, à parts égales, jamais trois identiques alignées.",
+        "de": "Fülle das Feld mit zwei Arten von Steinen, gleich verteilt, nie drei gleiche in einer Reihe.",
+        "ja": "2種類のピースを同じ数ずつ盤面に並べます。同じピースが3つ続いてはいけません。",
+        "ko": "두 종류의 조각을 같은 수만큼 채우세요. 같은 조각이 세 개 연속되면 안 돼요.",
+        "it": "Riempi la griglia con due tipi di pezzi, in parti uguali, mai tre uguali in fila.",
+        "zh-Hant": "用兩種棋子填滿盤面，數量一樣多，同一種不能三個連成一線。",
+        "ru": "Заполните поле фигурами двух видов поровну, и никогда три одинаковые не стоят подряд.",
+        "tr": "Tahtayı iki tür taşla eşit sayıda doldurun, aynı üç taş asla yan yana gelmesin.",
+        "uz": "Taxtani ikki xil donalar bilan teng toʻldiring, bir xil uchtasi hech qachon qatorda turmasin."
+      }
     },
     {
       "name": "Sleeplings",
@@ -35,7 +74,20 @@
       "icon": "studio-icon-sleeplings",
       "iconURL": "https://imaginadev.com/studio/icons/sleeplings.png",
       "sharedFile": null,
-      "live": true
+      "live": true,
+      "lines": {
+        "es": "Sonidos para dormir, escenas acogedoras y música para los pequeños, con temporizador y pantalla oscura.",
+        "pt-BR": "Sons para dormir, cenas aconchegantes e músicas para os pequenos, com timer e tela escura.",
+        "fr": "Sons pour dormir, scènes douillettes et musique pour les petits, avec minuteur et écran sombre.",
+        "de": "Einschlafgeräusche, gemütliche Szenen und Musik für die Kleinen, mit Schlaftimer und dunklem Bildschirm.",
+        "ja": "小さな子のための眠りの音、心地よい風景と音楽。スリープタイマーと暗い画面つき。",
+        "ko": "아이를 위한 수면 사운드, 아늑한 장면과 음악. 수면 타이머와 어두운 화면까지.",
+        "it": "Suoni per dormire, scene accoglienti e musica per i più piccoli, con timer e schermo scuro.",
+        "zh-Hant": "給小小孩的助眠音效、溫馨場景和音樂，附睡眠計時器與暗色畫面。",
+        "ru": "Звуки для сна, уютные сцены и музыка для малышей, с таймером сна и тёмным экраном.",
+        "tr": "Küçükler için uyku sesleri, sıcak sahneler ve müzik; uyku zamanlayıcısı ve karanlık ekranla.",
+        "uz": "Kichkintoylar uchun uyqu tovushlari, shinam manzaralar va musiqa, uyqu taymeri va qorongʻi ekran bilan."
+      }
     },
     {
       "name": "Quiltplace",
@@ -44,7 +96,20 @@
       "icon": "studio-icon-quiltplace",
       "iconURL": "https://imaginadev.com/studio/icons/quiltplace.png",
       "sharedFile": "quiltplace-progress.json",
-      "live": true
+      "live": true,
+      "lines": {
+        "es": "Divide la cuadrícula en rectángulos, con un número en cada uno, y mira cómo se forma una colcha.",
+        "pt-BR": "Divida a grade em retângulos, com um número em cada, e veja uma colcha de retalhos surgir.",
+        "fr": "Découpez la grille en rectangles, un nombre dans chacun, et regardez un patchwork prendre forme.",
+        "de": "Teile das Gitter in Rechtecke mit je einer Zahl und sieh zu, wie ein Quilt entsteht.",
+        "ja": "数字を1つずつ含むように盤面を長方形に分けると、キルトが仕上がっていきます。",
+        "ko": "격자를 숫자가 하나씩 들어간 직사각형으로 나누면 퀼트가 완성돼요.",
+        "it": "Dividi la griglia in rettangoli, con un numero in ciascuno, e guarda nascere una trapunta.",
+        "zh-Hant": "把格子切成長方形，每塊各含一個數字，看著拼布被一點一點拼出來。",
+        "ru": "Разрежьте сетку на прямоугольники, по одному числу в каждом, и смотрите, как складывается лоскутное одеяло.",
+        "tr": "Izgarayı her birinde bir sayı olan dikdörtgenlere bölün ve bir yorganın ortaya çıkışını izleyin.",
+        "uz": "Toʻrni har birida bitta raqam boʻlgan toʻrtburchaklarga boʻling va koʻrpa qanday paydo boʻlishini kuzating."
+      }
     },
     {
       "name": "Isleplace",
@@ -53,7 +118,20 @@
       "icon": "studio-icon-isleplace",
       "iconURL": "https://imaginadev.com/studio/icons/isleplace.png",
       "sharedFile": "isleplace-progress.json",
-      "live": true
+      "live": true,
+      "lines": {
+        "es": "Une las islas con puentes hasta que cada isla tenga el número que pide.",
+        "pt-BR": "Ligue as ilhas com pontes até cada ilha ter o número que pede.",
+        "fr": "Reliez les îles par des ponts jusqu’à ce que chaque île ait le nombre demandé.",
+        "de": "Verbinde die Inseln mit Brücken, bis jede Insel die Zahl hat, die sie verlangt.",
+        "ja": "島どうしを橋でつなぎ、どの島も書かれた数の橋になるようにします。",
+        "ko": "섬마다 적힌 숫자만큼 다리가 놓이도록 섬들을 다리로 이어요.",
+        "it": "Collega le isole con i ponti finché ogni isola ha il numero che chiede.",
+        "zh-Hant": "用橋把島嶼連起來，直到每座島的橋數都符合它的數字。",
+        "ru": "Соединяйте острова мостами, пока у каждого острова не будет столько мостов, сколько он просит.",
+        "tr": "Adaları köprülerle birleştirin, ta ki her ada istediği sayıya ulaşsın.",
+        "uz": "Orollarni koʻpriklar bilan bogʻlang, toki har bir orol soʻragan raqamga ega boʻlsin."
+      }
     },
     {
       "name": "Nineplace",
@@ -62,7 +140,20 @@
       "icon": "studio-icon-nineplace",
       "iconURL": "https://imaginadev.com/studio/icons/nineplace.png",
       "sharedFile": "nineplace-progress.json",
-      "live": true
+      "live": true,
+      "lines": {
+        "es": "Un sudoku diario y relajante cuyas pistas nombran la técnica y muestran las casillas que la prueban.",
+        "pt-BR": "Um sudoku diário e tranquilo cujas dicas nomeiam a técnica e mostram as casas que a provam.",
+        "fr": "Un sudoku quotidien et apaisant dont les indices nomment la technique et montrent les cases qui la prouvent.",
+        "de": "Ein entspanntes tägliches Sudoku, dessen Tipps die Technik nennen und die Felder zeigen, die sie beweisen.",
+        "ja": "毎日の穏やかなナンプレ。ヒントがテクニック名と、その根拠になるマスを示します。",
+        "ko": "매일 즐기는 편안한 스도쿠. 힌트가 기법 이름과 그 근거가 되는 칸을 보여 줘요.",
+        "it": "Un sudoku quotidiano e rilassante, con suggerimenti che nominano la tecnica e mostrano le caselle che la provano.",
+        "zh-Hant": "輕鬆的每日數獨，提示會說出技巧名稱，並標出證明它的格子。",
+        "ru": "Спокойное ежедневное судоку: подсказки называют приём и показывают клетки, которые его доказывают.",
+        "tr": "Sakin bir günlük Sudoku; ipuçları tekniğin adını söyler ve onu kanıtlayan kareleri gösterir.",
+        "uz": "Har kungi xotirjam Sudoku: maslahatlar usul nomini aytadi va uni isbotlovchi kataklarni koʻrsatadi."
+      }
     }
   ]
 }
